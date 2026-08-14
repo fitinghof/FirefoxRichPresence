@@ -1,0 +1,6 @@
+sites:
+  AMQ:
+    base_url: https://animemusicquiz.com
+    name: AMQ
+    details: Playing AMQ
+    image: https://animemusicquiz.com/favicon-32x32.png

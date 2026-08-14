@@ -1,0 +1,11 @@
+{
+    "manifest_version": 3,
+    "name": "Discord Rich Presence",
+    "version": "1.0.0",
+    "description": "Sets Discord Rich Presence based on the current page.",
+    "permissions": ["tabs"],
+    "host_permissions": ["http://127.0.0.1:3000/*"],
+    "background": {
+        "scripts": ["background.js"]
+    }
+}
